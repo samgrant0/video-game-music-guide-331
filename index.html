@@ -105,6 +105,8 @@
     nav.toc strong { display: block; margin-bottom: 6px; }
     nav.toc ol { margin: 0; padding-left: 1.3em; }
     nav.toc li { margin: 2px 0; }
+    nav.toc ol ol { padding-left: 1.4em; margin: 2px 0 8px; font-size: 0.95em; }
+    h2, h3 { scroll-margin-top: 16px; }
 
     /* Video */
     .video {
@@ -343,9 +345,36 @@
       <nav class="toc" aria-label="Contents">
         <strong>Contents</strong>
         <ol>
-          <li><a href="#learn">Part 1: Learn the Building Blocks</a></li>
-          <li><a href="#create">Part 2: Write Your Own Song</a></li>
-          <li><a href="#beyond">Part 3: Going Further</a></li>
+          <li><a href="#learn">Part 1: Learn the Building Blocks</a>
+            <ol>
+              <li><a href="#key-signature">Key Signature</a></li>
+              <li><a href="#basic-music-theory">Basic Music Theory</a></li>
+              <li><a href="#bass-line">Bass Line</a></li>
+              <li><a href="#melody">Melody</a></li>
+              <li><a href="#supporting-background-elements">Supporting Background Elements</a></li>
+              <li><a href="#extra-flair-and-chords">Extra Flair + Chords</a></li>
+              <li><a href="#structure">Structure</a></li>
+            </ol>
+          </li>
+          <li><a href="#create">Part 2: Write Your Own Song</a>
+            <ol>
+              <li><a href="#pick-a-key-signature">Pick a key signature</a></li>
+              <li><a href="#plan-your-structure">Plan your structure</a></li>
+              <li><a href="#pick-a-bass-line-for-section-a">Pick a bass line for section A</a></li>
+              <li><a href="#create-a-melody-for-section-a">Create a melody for section A</a></li>
+              <li><a href="#add-background-elements-to-section-a">Add background elements to section A</a></li>
+              <li><a href="#add-flair-to-section-a">Add flair to section A</a></li>
+              <li><a href="#repeat-steps-3-6-for-section-b">Repeat steps 3–6 for section B</a></li>
+              <li><a href="#connect-the-sections">Connect the sections</a></li>
+            </ol>
+          </li>
+          <li><a href="#beyond">Part 3: Going Further</a>
+            <ol>
+              <li><a href="#percussion-in-music">Percussion in Music</a></li>
+              <li><a href="#more-complex-use-of-volume">More Complex Use of Volume</a></li>
+              <li><a href="#using-inspiration-to-write-songs">Using Inspiration to Write Songs</a></li>
+            </ol>
+          </li>
         </ol>
       </nav>
     </header>
@@ -359,7 +388,7 @@
 
       <ol class="cards">
         <li>
-          <h3>Key Signature</h3>
+          <h3 id="key-signature">Key Signature</h3>
           <p>A key signature shows how many sharps or flats a song's key has. A song's key tells you which notes should be consistently raised or lowered throughout the song.</p>
           <p>There are two standard types of keys: major and minor. A major key sounds happy and bright, while a minor key sounds sadder or darker. In video games, major is used to show wonder, safety, and adventure, while minor is used to show danger, sorrow, or epic battles and events.</p>
 
@@ -398,7 +427,7 @@
         </li>
 
         <li>
-          <h3>Basic Music Theory</h3>
+          <h3 id="basic-music-theory">Basic Music Theory</h3>
           <h4>Absolute Basics</h4>
           <p>A note is the fundamental unit of music. It is defined by its pitch (how high or low it sounds) and duration (how long it is played).</p>
 
@@ -435,7 +464,7 @@
         </li>
 
         <li>
-          <h3>Bass Line</h3>
+          <h3 id="bass-line">Bass Line</h3>
           <p>Bass lines are the lower-pitched background section that gives music its rhythmic feeling. Melodies alone can be nice, but without a bass line, they can often feel shallow, especially for slower songs.</p>
           <p>Making bass lines is much different than making melodies. Bass lines are, by design, repetitive. A bass line will often repeat the same note or pattern from measure to measure while the melody changes. Bass lines should also be kept simple; the job of a bass line is not to be a counter melody; it's meant to support your melody.</p>
           <p>Bass lines can generally be divided into 4 groups:</p>
@@ -528,7 +557,7 @@
         </li>
 
         <li>
-          <h3>Melody</h3>
+          <h3 id="melody">Melody</h3>
           <p>The melody is the main tune of your song. It’s the part people remember and hum after they stop playing.</p>
           <p>Melodies usually play one note at a time and sit higher than everything else in your song.</p>
           <p>Melodies are the opposite of bass lines. A bass line repeats a simple pattern, but a melody moves around and changes. Your bass line supports your melody.</p>
@@ -626,7 +655,7 @@
         </li>
 
         <li>
-          <h3>Supporting Background Elements</h3>
+          <h3 id="supporting-background-elements">Supporting Background Elements</h3>
           <p>Background elements are supporting sections that help fill out a song's sound. Unlike bass lines, they generally don't have a rhythm and are sustained throughout a given measure, meaning the note starts at the beginning of the measure and stops at the end. These mainly consist of chords, arpeggios, or matching notes from the melody.</p>
           <ul class="options">
             <li><strong>Chords</strong> are exactly what they sound like; instead of individual notes, you will play chords from your melody.
@@ -655,7 +684,7 @@
         </li>
 
         <li>
-          <h3>Extra Flair + Chords</h3>
+          <h3 id="extra-flair-and-chords">Extra Flair + Chords</h3>
           <p>The last part you will create for your song is the "flair". Flair parts have no real definition or structure; they are basically extra bits you add to spice up your song. Despite their loose definition, flair is extremely important in your songs. It's what really distinguishes good songs from great ones, more than any basic theory could.</p>
           <p>Examples include super-high notes playing a basic pattern, an extra instrument playing certain parts of the melody to make it sound more intense, or playing full chords during certain parts of your melody instead of just using them as a base. These are some examples that could help inspire you:</p>
 
@@ -691,7 +720,7 @@
         </li>
 
         <li>
-          <h3>Structure</h3>
+          <h3 id="structure">Structure</h3>
           <p>A song's structure is the order its sections play in. Most songs you hear on the radio are built from verses, choruses, and bridges, but video game music works differently. A player might stay in one area for a few seconds or for an hour, so instead of playing once from start to finish, game music is made to repeat.</p>
           <p>Because of this, game songs are mainly built around <strong>the loop</strong>. The loop is the most important part of almost every game song. It's the main body of the song, and it repeats for as long as the player stays in that area. The end of the loop should flow right back into the beginning, so the player doesn't notice where it restarts.</p>
 
@@ -719,7 +748,7 @@
 
       <ol class="cards">
         <li>
-          <h3>Pick a key signature</h3>
+          <h3 id="pick-a-key-signature">Pick a key signature</h3>
           <p>Pick a key based on the kind of song you want to make. If you want a happy, bright, or adventurous song, pick a major key. If you want a sad, dark, or tense song, pick a minor key.</p>
           <p>Here are a few easy keys to start with, along with the notes in each one. Any note not listed as a sharp or flat is played normally.</p>
 
@@ -741,7 +770,7 @@
         </li>
 
         <li>
-          <h3>Plan your structure</h3>
+          <h3 id="plan-your-structure">Plan your structure</h3>
           <p>Your song will use an ABA structure: section A, then a contrasting section B, then section A again. Together, these three sections are your <strong>main loop</strong>, the part of the song that repeats for as long as the player stays in that part of the game.</p>
           <div class="aba" role="img" aria-label="The main loop: A, then B, then A"><span>A</span><span class="b">B</span><span>A</span></div>
           <p class="aba-caption">A, B, A is the main loop and repeats.</p>
@@ -761,7 +790,7 @@
         </li>
 
         <li>
-          <h3>Pick a bass line for section A</h3>
+          <h3 id="pick-a-bass-line-for-section-a">Pick a bass line for section A</h3>
           <p>The first part of the song you will make is the bass line. You don't always need to start here, but it can be really helpful for making your melody later.</p>
           <p>To get started, choose one of these simple bass line types from the earlier examples. (Complex and Melody Conversion are skipped here because they are difficult to use without much experience.)</p>
 
@@ -805,7 +834,7 @@
         </li>
 
         <li>
-          <h3>Create a melody for section A</h3>
+          <h3 id="create-a-melody-for-section-a">Create a melody for section A</h3>
           <p>The part of the song you will make now is the melody. You’ll build it right on top of your bass line.</p>
           <ol>
             <li><strong>Step 1:</strong> Look at the bass note at the start of each measure.</li>
@@ -855,7 +884,7 @@
         </li>
 
         <li>
-          <h3>Add background elements to section A</h3>
+          <h3 id="add-background-elements-to-section-a">Add background elements to section A</h3>
           <p>For your background elements, pick one of the three types: chords, arpeggios, or matching notes.</p>
           <ul class="options">
             <li>If you pick <strong>chords</strong>, the easiest way is to reuse the chords you chose for your melody. Play the chord for the whole measure and repeat this for the entire section. If you don't want to play the entire chord, you can also use just 2 notes from it.</li>
@@ -866,7 +895,7 @@
         </li>
 
         <li>
-          <h3>Add flair to section A</h3>
+          <h3 id="add-flair-to-section-a">Add flair to section A</h3>
           <p>For your flair, you should mainly focus on 2 things: chords and "bonus notes".</p>
           <p><strong>Chords</strong> are just individual notes from your melody turned into chords. This usually works best if done only once per measure, or even only a few times per section. Inverted chords often work best, but if they don't sound right, you can also try keeping the original note in the middle or top of the chord.</p>
           <p class="example-label">Example of adding chords to a song</p>
@@ -894,7 +923,7 @@
         </li>
 
         <li>
-          <h3>Repeat steps 3–6 for section B</h3>
+          <h3 id="repeat-steps-3-6-for-section-b">Repeat steps 3–6 for section B</h3>
           <p>[Build section B the same way: bass line, melody, background, then flair.]</p>
           <div class="note tip">
             <strong>Tip</strong>
@@ -903,7 +932,7 @@
         </li>
 
         <li>
-          <h3>Connect the sections</h3>
+          <h3 id="connect-the-sections">Connect the sections</h3>
           <p>Link your sections so the song flows smoothly from start to finish.</p>
           <ul>
             <li>Connect A → B: e.g. a fill, a build-up, or a chord that leads into B</li>
@@ -923,7 +952,7 @@
 
       <ol class="cards bulleted">
         <li>
-          <h3>Percussion in Music</h3>
+          <h3 id="percussion-in-music">Percussion in Music</h3>
           <p>Percussion is also commonly used in video game music. These can include drums, claps, and other random sound effects.</p>
           <p>Percussion is mainly used in 2 ways:</p>
           <ul class="options">
@@ -933,7 +962,7 @@
         </li>
 
         <li>
-          <h3>More Complex Use of Volume</h3>
+          <h3 id="more-complex-use-of-volume">More Complex Use of Volume</h3>
           <p>Beyond individual note volume, many DAWs let you change an entire track's volume over time.</p>
           <p>This has many uses, but the most impactful are fading out long notes and building up to transitions.</p>
           <ul class="options">
@@ -947,7 +976,7 @@
         </li>
 
         <li>
-          <h3>Using Inspiration to Write Songs</h3>
+          <h3 id="using-inspiration-to-write-songs">Using Inspiration to Write Songs</h3>
           <p>One of the easiest ways to start a song is to look for inspiration. This is especially helpful for melodies and bass lines but can also apply to other aspects of the song. If you want to use a song as inspiration, the best way is to find a piano-solo version, which you can do by searching “‘song name’ piano solo sheet music.”</p>
           <p>You can usually find sheet music versions of the song on websites like MuseScore. This will, however, require you to know how to read sheet music. While you can find MIDI files and use those instead, it is much easier to find and read sheet music.</p>
 
