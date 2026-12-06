@@ -102,10 +102,16 @@
       padding: 16px 20px;
       margin-top: 32px;
     }
-    nav.toc strong { display: block; margin-bottom: 6px; }
-    nav.toc ol { margin: 0; padding-left: 1.3em; }
-    nav.toc li { margin: 2px 0; }
-    nav.toc ol ol { padding-left: 1.4em; margin: 2px 0 8px; font-size: 0.95em; }
+    nav.toc strong { display: block; margin-bottom: 0; }
+    nav.toc > ol { list-style: none; margin: 0; padding: 0; }
+    nav.toc > ol > li { margin: 0; padding: 12px 0 0; }
+    nav.toc > ol > li + li { margin-top: 12px; border-top: 1px solid var(--border); }
+    nav.toc > ol > li > a { display: block; font-weight: 600; line-height: 1.3; margin-bottom: 8px; }
+    nav.toc ol ol { margin: 0; padding-left: 1.4em; font-size: 0.88rem; line-height: 1.35; }
+    nav.toc ol ol li { margin: 0 0 6px; }
+    nav.toc ol ol li::marker { color: var(--muted); }
+    nav.toc ol ol a { color: var(--text); text-decoration: none; }
+    nav.toc ol ol a:hover { color: var(--accent); text-decoration: underline; }
     h2, h3 { scroll-margin-top: 16px; }
 
     /* Video */
@@ -334,12 +340,12 @@
     <header>
       <p class="eyebrow">ENG 331 · Instructions</p>
       <h1>How to Make Video Game Music</h1>
-      <p class="byline">By Samuel Grant, Eli Krazner, and LaBron Thompson</p>
+      <p class="byline">By Samuel Grant, Eli Krasner, and LaBron Thompson</p>
 
       <div class="meta">
         <div><span>Time needed</span><strong>About 1–2 hours</strong></div>
         <div><span>Difficulty</span><strong>Beginner</strong></div>
-        <div><span>Audience</span><strong>New songwriters with some theory and music-writing background</strong></div>
+        <div><span>Audience</span><strong>New songwriters with some DAW and music-writing background</strong></div>
       </div>
 
       <nav class="toc" aria-label="Contents">
@@ -998,7 +1004,7 @@
     </section>
 
     <footer>
-      Samuel Grant, Eli Krazner, and LaBron Thompson · ENG 331 · Fall 2026<br>
+      Samuel Grant, Eli Krasner, and LaBron Thompson · ENG 331 · Fall 2026<br>
       This page was designed by Samuel Grant
     </footer>
 
