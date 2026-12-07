@@ -190,6 +190,8 @@
     ol.cards figure img.diagram { max-width: 380px; }
     ol.cards figure .video { margin: 0; }
     ol.cards figure audio { display: block; width: 100%; height: 40px; margin-top: 8px; }
+    /* Small label above a player when a figure has more than one clip */
+    ol.cards figure .clip-label { margin: 10px 0 -4px; font-size: 0.85rem; font-weight: 600; color: var(--muted); }
 
     /* Custom audio player (built by the script at the bottom of the page) */
     /* No background of its own: uses the page's text color, so it works in light and dark mode */
@@ -457,6 +459,11 @@
           <p class="example-label">Triads</p>
           <p>Triads are chords consisting of exactly 3 notes within a given scale, skipping one note at a time. Applying this to C Major, the triads would be:</p>
           <p class="sequence">CEG, DFA, EGB, FAC, GBD, ACE, BDF</p>
+          <figure>
+            <img src="images/theory-c-major-chords.png" alt="Piano roll of all seven C major triads played one after another, climbing from C-E-G up to B-D-F and ending on a high C-E-G." loading="lazy">
+            <audio controls preload="none" src="audio/theory-c-major-chords.mp3">Your browser can't play this audio.</audio>
+            <figcaption>All of the C major chords.</figcaption>
+          </figure>
           <p>or generalizing to all major keys:</p>
           <p class="sequence">I - ii - iii - IV - V - vi - vii°</p>
           <p>where the numerals correspond to scale degrees and capitalization indicates quality. Lowercase corresponds to minor triads; uppercase corresponds to major triads. The one with the circle is a diminished triad.</p>
@@ -467,6 +474,11 @@
           <p>Think of the chord progression as a sequence of events, where each new event adds context to previous and subsequent events, building a larger, cohesive story arc.</p>
           <p>These can be written using the numeral notation from the Triads section to produce progressions like so:</p>
           <p class="sequence">ii - V - I, &nbsp; I - vi - V - iii - V - I</p>
+          <figure>
+            <img src="images/theory-c-major-progressions.png" alt="Piano roll of two chord progressions in C major: D minor, G, C, then C, A minor, G, E minor, G, C." loading="lazy">
+            <audio controls preload="none" src="audio/theory-c-major-progressions.mp3">Your browser can't play this audio.</audio>
+            <figcaption>Both chord progressions above, played in C major.</figcaption>
+          </figure>
         </li>
 
         <li>
@@ -486,6 +498,10 @@
             <p class="example-label">Example from a popular game song: Asgore (Undertale)</p>
             <figure>
               <img src="images/bass-updown-asgore.png" alt="Piano roll of the Asgore bass line. A low note alternates with a repeated higher note, and the pattern shifts each measure." loading="lazy">
+              <p class="clip-label">Bass line only</p>
+              <audio controls preload="none" src="audio/bass-updown-asgore-bass.mp3" aria-label="Asgore bass line only">Your browser can't play this audio.</audio>
+              <p class="clip-label">Full example</p>
+              <audio controls preload="none" src="audio/bass-updown-asgore-full.mp3" aria-label="Asgore full example">Your browser can't play this audio.</audio>
               <figcaption>The bass line from Asgore.</figcaption>
             </figure>
             <figure>
@@ -507,6 +523,10 @@
             <p class="example-label">Example from a popular game song: Megalovania (Undertale)</p>
             <figure>
               <img src="images/bass-repeat-megalovania.png" alt="Piano roll of the Megalovania bass line. A fast rhythm repeats on one pitch and moves to a new pitch each measure." loading="lazy">
+              <p class="clip-label">Bass line only</p>
+              <audio controls preload="none" src="audio/bass-repeat-megalovania-bass.mp3" aria-label="Megalovania bass line only">Your browser can't play this audio.</audio>
+              <p class="clip-label">Full example</p>
+              <audio controls preload="none" src="audio/bass-repeat-megalovania-full.mp3" aria-label="Megalovania full example">Your browser can't play this audio.</audio>
               <figcaption>The bass line from Megalovania.</figcaption>
             </figure>
             <figure>
@@ -529,6 +549,10 @@
             <p class="example-label">Example from a popular game song: The Only Thing I Know For Real (Metal Gear Rising: Revengeance)</p>
             <figure>
               <img src="images/bass-complex-only-thing.png" alt="Piano roll of the bass line from The Only Thing I Know For Real." loading="lazy">
+              <p class="clip-label">Bass line only</p>
+              <audio controls preload="none" src="audio/bass-complex-only-thing-bass.mp3" aria-label="The Only Thing I Know For Real bass line only">Your browser can't play this audio.</audio>
+              <p class="clip-label">Full example</p>
+              <audio controls preload="none" src="audio/bass-complex-only-thing-full.mp3" aria-label="The Only Thing I Know For Real full example">Your browser can't play this audio.</audio>
               <figcaption>The bass line from The Only Thing I Know For Real.</figcaption>
             </figure>
             <figure>
@@ -550,6 +574,10 @@
             <p class="example-label">Example from a popular game song: Aria Math (Minecraft)</p>
             <figure>
               <img src="images/bass-melody-conversion-aria-math.png" alt="Piano roll of Aria Math, where the original melody moves down into the bass." loading="lazy">
+              <p class="clip-label">Bass line only</p>
+              <audio controls preload="none" src="audio/bass-melody-conversion-aria-math-bass.mp3" aria-label="Aria Math bass line only">Your browser can't play this audio.</audio>
+              <p class="clip-label">Full example</p>
+              <audio controls preload="none" src="audio/bass-melody-conversion-aria-math-full.mp3" aria-label="Aria Math full example">Your browser can't play this audio.</audio>
               <figcaption>The bass line from Aria Math.</figcaption>
             </figure>
             <figure>
@@ -954,7 +982,7 @@
          ========================================================= -->
     <section id="beyond">
       <h2><span class="part-label">Part 3</span>Going Further</h2>
-      <p class="section-intro">You've written your first song. These topics will help you with future songs.</p>
+      <p class="section-intro">This guide didn't cover everything that goes into making music, so here are some things you can work on to make even better music in the future!</p>
 
       <ol class="cards bulleted">
         <li>
@@ -1026,7 +1054,7 @@
 
       document.querySelectorAll('audio[controls]').forEach(function (audio) {
         var cap = audio.closest('figure') && audio.closest('figure').querySelector('figcaption');
-        var label = cap ? cap.textContent.trim().split('. ')[0].replace(/\.$/, '') : 'audio example';
+        var label = audio.getAttribute('aria-label') || (cap ? cap.textContent.trim().split('. ')[0].replace(/\.$/, '') : 'audio example');
 
         var player = document.createElement('div');
         player.className = 'player';
